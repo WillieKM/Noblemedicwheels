@@ -28,6 +28,7 @@ export const metadata = {
     description:
       "Common questions about booking non-emergency cabulance and wheelchair rides, dialysis transport, insurance coverage, and service areas in King, Pierce, Snohomish & Thurston County.",
     url: "https://www.noblemedicwheels.com/faq",
+    images: [{ url: "/logo.jpg", width: 1177, height: 1186 }],
   },
 };
 

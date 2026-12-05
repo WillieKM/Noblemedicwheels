@@ -19,6 +19,7 @@ export async function generateMetadata({ params }) {
       title: post.title,
       description: post.excerpt,
       url: `https://www.noblemedicwheels.com/blog/${post.slug}`,
+      images: [{ url: "/logo.jpg", width: 1177, height: 1186 }],
       type: "article",
     },
   };

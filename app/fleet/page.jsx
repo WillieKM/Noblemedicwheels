@@ -10,6 +10,7 @@ export const metadata = {
     description:
       "ADA-compliant, professionally maintained cabulance and wheelchair vans serving King, Pierce, Snohomish & Thurston County.",
     url: "https://www.noblemedicwheels.com/fleet",
+    images: [{ url: "/logo.jpg", width: 1177, height: 1186 }],
   },
 };
 

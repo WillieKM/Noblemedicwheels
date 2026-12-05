@@ -15,7 +15,7 @@ export async function generateMetadata({ params }) {
     title: s.metaTitle,
     description: s.metaDesc,
     alternates: { canonical: `/services/${s.slug}` },
-    openGraph: { title: s.metaTitle, description: s.metaDesc, url: `https://www.noblemedicwheels.com/services/${s.slug}` },
+    openGraph: { title: s.metaTitle, description: s.metaDesc, url: `https://www.noblemedicwheels.com/services/${s.slug}`, images: [{ url: "/logo.jpg", width: 1177, height: 1186 }] },
   };
 }
 

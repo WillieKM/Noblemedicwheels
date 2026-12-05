@@ -10,6 +10,7 @@ export const metadata = {
     title: "NEMT Resources — Noble Medic Wheels",
     description: "Guides on medical transportation, dialysis transport, and NEMT services in Western Washington.",
     url: "https://www.noblemedicwheels.com/blog",
+    images: [{ url: "/logo.jpg", width: 1177, height: 1186 }],
   },
 };
 

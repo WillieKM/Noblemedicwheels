@@ -10,6 +10,7 @@ export const metadata = {
     description:
       "Reliable, compliant non-emergency cabulance and NEMT partner for brokers and care coordinators serving King, Pierce, Snohomish & Thurston County.",
     url: "https://www.noblemedicwheels.com/brokers",
+    images: [{ url: "/logo.jpg", width: 1177, height: 1186 }],
   },
 };
 

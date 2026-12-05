@@ -19,6 +19,7 @@ export async function generateMetadata({ params }) {
       title: data.metaTitle,
       description: data.metaDesc,
       url: `https://www.noblemedicwheels.com/locations/${data.slug}`,
+      images: [{ url: "/logo.jpg", width: 1177, height: 1186 }],
     },
   };
 }

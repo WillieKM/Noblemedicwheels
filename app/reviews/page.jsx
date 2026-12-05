@@ -12,6 +12,7 @@ export const metadata = {
     description:
       "Real reviews from riders across King, Pierce, Snohomish, and Thurston County. Share your experience too.",
     url: "https://www.noblemedicwheels.com/reviews",
+    images: [{ url: "/logo.jpg", width: 1177, height: 1186 }],
   },
 };
 

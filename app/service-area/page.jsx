@@ -10,6 +10,7 @@ export const metadata = {
     description:
       "Serving King, Pierce, Snohomish, and Thurston County including Seattle, Tacoma, Everett, Renton, Lynnwood, Puyallup, and more.",
     url: "https://www.noblemedicwheels.com/service-area",
+    images: [{ url: "/logo.jpg", width: 1177, height: 1186 }],
   },
 };
 

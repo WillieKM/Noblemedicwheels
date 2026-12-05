@@ -10,6 +10,7 @@ export const metadata = {
     description:
       "Schedule wheelchair transport, dialysis rides, or medical appointments in King, Pierce, Snohomish & Thurston County. Call 253-374-9087 or submit a request online.",
     url: "https://www.noblemedicwheels.com/contact",
+    images: [{ url: "/logo.jpg", width: 1177, height: 1186 }],
   },
 };
 

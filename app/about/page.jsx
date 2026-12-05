@@ -3,13 +3,14 @@ import Reveal from "../../components/Reveal";
 export const metadata = {
   title: "About Us | Non-Emergency Cabulance & NEMT",
   description:
-    "Noble Medic Wheels is a locally owned non-emergency cabulance and NEMT provider in King, Pierce, Snohomish & Thurston County, committed to safe, dignified, punctual medical transportation.",
+    "Locally owned non-emergency cabulance and NEMT provider in King, Pierce, Snohomish & Thurston County. Safe, dignified, punctual medical transportation.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About Noble Medic Wheels — Non-Emergency Cabulance & NEMT Provider",
     description:
       "Locally owned non-emergency cabulance and medical transportation in King, Pierce, Snohomish & Thurston County. ADA-compliant vehicles and professionally trained drivers.",
     url: "https://www.noblemedicwheels.com/about",
+    images: [{ url: "/logo.jpg", width: 1177, height: 1186 }],
   },
 };
 

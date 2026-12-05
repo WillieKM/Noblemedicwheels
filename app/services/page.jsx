@@ -5,13 +5,14 @@ import { serviceDetails } from "../../lib/serviceData";
 export const metadata = {
   title: "Non-Emergency Cabulance & NEMT Services",
   description:
-    "ADA-compliant non-emergency cabulance transportation: wheelchair rides, recurring dialysis transport, ambulatory appointments, and hospital discharges across King, Pierce, Snohomish & Thurston County.",
+    "ADA-compliant cabulance: wheelchair rides, recurring dialysis, ambulatory appointments & hospital discharges in King, Pierce, Snohomish & Thurston County.",
   alternates: { canonical: "/services" },
   openGraph: {
     title: "Non-Emergency Cabulance & NEMT Services — Wheelchair, Dialysis & Hospital Transport",
     description:
       "Non-emergency cabulance transport, dialysis transport, wheelchair-accessible rides, ambulatory appointments, and hospital discharges across King, Pierce, Snohomish & Thurston County.",
     url: "https://www.noblemedicwheels.com/services",
+    images: [{ url: "/logo.jpg", width: 1177, height: 1186 }],
   },
 };
 
