@@ -1,7 +1,7 @@
 import Reveal from "../../components/Reveal";
 
 export const metadata = {
-  title: "Our Fleet | Non-Emergency Cabulance Vehicles | Noble Medic Wheels",
+  title: "Our Fleet | Non-Emergency Cabulance Vehicles",
   description:
     "ADA-compliant, professionally maintained cabulance and wheelchair vans built for safe, comfortable non-emergency medical transportation in King, Pierce, Snohomish & Thurston County.",
   alternates: { canonical: "/fleet" },

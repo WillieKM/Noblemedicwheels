@@ -1,7 +1,7 @@
 import ContactForm from "./ContactForm";
 
 export const metadata = {
-  title: "Request a Non-Emergency Cabulance Ride | Noble Medic Wheels",
+  title: "Request a Non-Emergency Cabulance Ride",
   description:
     "Schedule your non-emergency cabulance or medical transportation with Noble Medic Wheels. Call or text 253-374-9087, or request a ride online.",
   alternates: { canonical: "/contact" },

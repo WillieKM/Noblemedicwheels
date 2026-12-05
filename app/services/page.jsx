@@ -1,7 +1,9 @@
+import Link from "next/link";
 import Reveal from "../../components/Reveal";
+import { serviceDetails } from "../../lib/serviceData";
 
 export const metadata = {
-  title: "Non-Emergency Cabulance & NEMT Services | Noble Medic Wheels",
+  title: "Non-Emergency Cabulance & NEMT Services",
   description:
     "ADA-compliant non-emergency cabulance transportation: wheelchair rides, recurring dialysis transport, ambulatory appointments, and hospital discharges across King, Pierce, Snohomish & Thurston County.",
   alternates: { canonical: "/services" },
@@ -71,6 +73,14 @@ export default function ServicesPage() {
             </p>
           </div>
         </Reveal>
+      </section>
+    <section className="container narrow">
+        <h2>Learn More About Each Service</h2>
+        <ul className="checklist">
+          {serviceDetails.map((x) => (
+            <li key={x.slug}><Link href={`/services/${x.slug}`}>{x.name}</Link></li>
+          ))}
+        </ul>
       </section>
     </main>
   );

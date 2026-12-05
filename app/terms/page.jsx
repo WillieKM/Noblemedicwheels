@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Terms of Service | Noble Medic Wheels",
+  title: "Terms of Service",
   description:
     "Terms of use for the Noble Medic Wheels website and ride request process.",
   alternates: { canonical: "/terms" },

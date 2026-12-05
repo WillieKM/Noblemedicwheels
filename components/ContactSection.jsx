@@ -24,7 +24,8 @@ export default function ContactSection() {
         <h3>Contact Information</h3>
         <p><strong>Phone:</strong> 253-374-9087</p>
         <p><strong>Email:</strong> info@noblemedicwheels.com</p>
-        <p><strong>Hours:</strong> Monday–Saturday, 6 AM – 8 PM</p>
+        <p><strong>Hours:</strong> Mon–Fri 6 AM – 6 PM, Sat 8 AM – 5 PM. Sunday by appointment only.</p>
+        <p><a href="tel:12533749087" className="btn-primary">Call 253-374-9087</a></p>
       </div>
     </>
   );

@@ -19,7 +19,7 @@ const faqSchema = {
 };
 
 export const metadata = {
-  title: "Non-Emergency Cabulance & NEMT FAQs | Noble Medic Wheels",
+  title: "Non-Emergency Cabulance & NEMT FAQs",
   description:
     "Answers to common questions about our non-emergency cabulance and NEMT services — wheelchair rides, dialysis transport, booking, and insurance coverage.",
   alternates: { canonical: "/faq" },

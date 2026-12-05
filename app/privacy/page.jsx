@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Privacy Policy | Noble Medic Wheels",
+  title: "Privacy Policy",
   description:
     "How Noble Medic Wheels collects, uses, and protects information submitted through our website and ride request forms.",
   alternates: { canonical: "/privacy" },

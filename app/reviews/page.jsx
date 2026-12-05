@@ -3,7 +3,7 @@ import ReviewForm from "./ReviewForm";
 import Reveal from "../../components/Reveal";
 
 export const metadata = {
-  title: "Patient Reviews & Testimonials | Noble Medic Wheels",
+  title: "Patient Reviews & Testimonials",
   description:
     "Read what patients and families say about Noble Medic Wheels non-emergency cabulance and medical transportation, and share your own experience.",
   alternates: { canonical: "/reviews" },

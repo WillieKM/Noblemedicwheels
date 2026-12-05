@@ -1,7 +1,7 @@
 import Reveal from "../../components/Reveal";
 
 export const metadata = {
-  title: "Non-Emergency Cabulance & NEMT Service Area | King, Pierce, Snohomish & Thurston Co.",
+  title: "Non-Emergency Cabulance & NEMT Service Area | King, Pierce, Snohomish & Thurston",
   description:
     "Noble Medic Wheels serves Seattle, Renton, Kent, Tacoma, Everett, Marysville, Lynnwood and more with non-emergency cabulance and medical transportation.",
   alternates: { canonical: "/service-area" },

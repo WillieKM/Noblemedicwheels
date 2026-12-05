@@ -1747,3 +1747,6 @@ footer a:hover {
     font-size: 1.9rem;
   }
 }
+
+.logo-wrap, .logo-wrap:hover { text-decoration: none; }
+.logo-text { text-decoration: none; }

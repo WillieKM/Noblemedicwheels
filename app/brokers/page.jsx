@@ -1,7 +1,7 @@
 import Reveal from "../../components/Reveal";
 
 export const metadata = {
-  title: "For Brokers & Care Partners | Noble Medic Wheels",
+  title: "For Brokers & Care Partners",
   description:
     "Reliable, compliant non-emergency cabulance and medical transportation partner for brokers, Medicaid, and managed care in King, Pierce, Snohomish & Thurston County.",
   alternates: { canonical: "/brokers" },

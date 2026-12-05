@@ -2,7 +2,10 @@ import { Resend } from "resend";
 import { NextResponse } from "next/server";
 
 export async function POST(request) {
-  const d = await request.json();
+  const raw = await request.json();
+  const esc = (v) =>
+    String(v ?? "").slice(0, 2000).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const d = Object.fromEntries(Object.entries(raw || {}).map(([k, v]) => [k, k === "company" ? v : esc(v)]));
 
   if (d.company) {
     // Honeypot tripped — silently accept without emailing to avoid tipping off the bot.

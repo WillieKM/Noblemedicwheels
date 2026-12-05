@@ -1,7 +1,7 @@
 import LeadEvent from "../../components/LeadEvent";
 
 export const metadata = {
-  title: "Thank You | Noble Medic Wheels",
+  title: "Thank You",
 };
 
 export default function ThankYouPage() {

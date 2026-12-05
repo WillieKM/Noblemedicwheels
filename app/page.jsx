@@ -7,9 +7,9 @@ import Reveal from "../components/Reveal";
 
 export const metadata = {
   title:
-    "Noble Medic Wheels | Cabulance & NEMT in Seattle & Tacoma, WA",
+    "Cabulance & NEMT in Seattle, Tacoma & Auburn, WA",
   description:
-    "Safe, reliable non-emergency cabulance and medical transportation across King, Pierce, Snohomish & Thurston County. ADA-compliant wheelchair rides, dialysis transport, and hospital discharges.",
+    "Non-emergency cabulance and medical transport across King, Pierce, Snohomish & Thurston County. Wheelchair, dialysis, discharge and stretcher rides.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Noble Medic Wheels — Non-Emergency Cabulance & Medical Transportation",

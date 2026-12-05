@@ -3,7 +3,7 @@ import { posts } from "../../lib/blogPosts";
 import Reveal from "../../components/Reveal";
 
 export const metadata = {
-  title: "NEMT & Cabulance Resources | Noble Medic Wheels",
+  title: "NEMT & Cabulance Resources",
   description: "Guides on non-emergency cabulance and medical transportation in King, Pierce, Snohomish, and Thurston County — dialysis transport, wheelchair rides, and choosing a provider.",
   alternates: { canonical: "/blog" },
   openGraph: {
