@@ -113,6 +113,7 @@ export default async function CityPage({ params }) {
               <ul className="list" style={{ marginTop: "1rem" }}>
                 {data.highlights.map((h) => <li key={h}>{h}</li>)}
               </ul>
+              {data.localDetail && <p style={{ marginTop: "1rem" }}>{data.localDetail}</p>}
             </Reveal>
           </div>
         </section>
