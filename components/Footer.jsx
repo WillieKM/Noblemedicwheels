@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { cities } from "../lib/locationData";
+import { serviceDetails } from "../lib/serviceData";
 
 export default function Footer() {
   return (
@@ -27,6 +28,18 @@ export default function Footer() {
             <li><Link href="/reviews">Reviews</Link></li>
             <li><Link href="/blog">Resources</Link></li>
             <li><Link href="/contact">Request a Ride</Link></li>
+          </ul>
+        </div>
+
+        {/* SERVICES */}
+        <div className="footer-col">
+          <h4>Services</h4>
+          <ul>
+            {serviceDetails.map((s) => (
+              <li key={s.slug}>
+                <Link href={`/services/${s.slug}`}>{s.name}</Link>
+              </li>
+            ))}
           </ul>
         </div>
 
