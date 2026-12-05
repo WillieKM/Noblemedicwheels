@@ -8,7 +8,8 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }) {
-  const s = serviceDetails.find((x) => x.slug === params.slug);
+  const route = await params;
+  const s = serviceDetails.find((x) => x.slug === route.slug);
   if (!s) return {};
   return {
     title: s.metaTitle,
@@ -18,8 +19,9 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default function ServicePage({ params }) {
-  const s = serviceDetails.find((x) => x.slug === params.slug);
+export default async function ServicePage({ params }) {
+  const route = await params;
+  const s = serviceDetails.find((x) => x.slug === route.slug);
   if (!s) notFound();
   const faqSchema = {
     "@context": "https://schema.org",

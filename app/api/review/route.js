@@ -6,13 +6,14 @@ export async function POST(request) {
   const esc = (v) =>
     String(v ?? "").slice(0, 2000).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const d = Object.fromEntries(Object.entries(raw || {}).map(([k, v]) => [k, k === "company" ? v : esc(v)]));
+  const plain = (v) => String(v ?? "").replace(/[\r\n]+/g, " ").slice(0, 200);
 
   if (d.company) {
     // Honeypot tripped — silently accept without emailing to avoid tipping off the bot.
     return NextResponse.json({ ok: true });
   }
 
-  const rating = Number(d.rating) || 0;
+  const rating = Math.min(5, Math.max(0, Math.round(Number(d.rating) || 0)));
   const stars = "★".repeat(rating) + "☆".repeat(5 - rating);
 
   if (!process.env.RESEND_API_KEY) {
@@ -28,7 +29,7 @@ export async function POST(request) {
     await resend.emails.send({
       from,
       to,
-      subject: `New Review — ${rating} Stars from ${d.name}`,
+      subject: `New Review — ${rating} Stars from ${plain(raw?.name)}`,
       html: `
         <div style="font-family:sans-serif;max-width:560px;margin:auto">
           <h2 style="color:#0b2a4a">New Review Submitted</h2>

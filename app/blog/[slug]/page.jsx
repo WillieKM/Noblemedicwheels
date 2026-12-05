@@ -8,7 +8,8 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }) {
-  const post = posts.find((p) => p.slug === params.slug);
+  const route = await params;
+  const post = posts.find((p) => p.slug === route.slug);
   if (!post) return {};
   return {
     title: post.title,
@@ -23,8 +24,9 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default function BlogPost({ params }) {
-  const post = posts.find((p) => p.slug === params.slug);
+export default async function BlogPost({ params }) {
+  const route = await params;
+  const post = posts.find((p) => p.slug === route.slug);
   if (!post) notFound();
 
   const schema = {

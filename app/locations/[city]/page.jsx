@@ -8,7 +8,8 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }) {
-  const data = cities.find((c) => c.slug === params.city);
+  const route = await params;
+  const data = cities.find((c) => c.slug === route.city);
   if (!data) return {};
   return {
     title: data.metaTitle,
@@ -30,8 +31,9 @@ const services = [
   { icon: "🛏️", name: "Gurney / Stretcher Transportation", desc: "Door-to-door transport for patients who must remain lying down." },
 ];
 
-export default function CityPage({ params }) {
-  const data = cities.find((c) => c.slug === params.city);
+export default async function CityPage({ params }) {
+  const route = await params;
+  const data = cities.find((c) => c.slug === route.city);
   if (!data) notFound();
 
   return (
