@@ -146,6 +146,7 @@ export default function FAQPage() {
               You can request a ride by calling{" "}
               <strong>253-374-9087</strong> or by using the Request a Ride form on
               our website.
+              You can also <a href="https://medicalride.org/find-medical-transport/company/noble-medic-wheels" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "underline" }}>view Noble Medic Wheels on MedicalRide</a>.
             </p>
           </div>
         </Reveal>
